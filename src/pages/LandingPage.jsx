@@ -7,8 +7,9 @@
 
 import { useState, useEffect } from 'react'
 
-// ─── Formspree endpoint — replace YOUR_FORMSPREE_ID before go-live ───────────
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORMSPREE_ID'
+// ─── Formspree endpoints — replace placeholders before go-live ───────────────
+const FORMSPREE_ENDPOINT         = 'https://formspree.io/f/YOUR_FORMSPREE_ID'
+const FORMSPREE_REVIEWS_ENDPOINT = 'https://formspree.io/f/YOUR_REVIEWS_FORMSPREE_ID'
 // ─────────────────────────────────────────────────────────────────────────────
 
 const SERVICES = [
@@ -186,11 +187,22 @@ export default function LandingPage() {
   const [submitting, setSubmitting] = useState(false)
   const [formError, setFormError] = useState('')
   const [scrolled, setScrolled] = useState(false)
+  const [reviews, setReviews] = useState([])
+  const [reviewForm, setReviewForm] = useState({ name: '', business: '', rating: '5', review: '' })
+  const [reviewSubmitted, setReviewSubmitted] = useState(false)
+  const [reviewSubmitting, setReviewSubmitting] = useState(false)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40)
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  useEffect(() => {
+    fetch('/reviews.json')
+      .then(r => r.ok ? r.json() : [])
+      .then(data => setReviews(Array.isArray(data) ? data : []))
+      .catch(() => {})
   }, [])
 
   async function handleSubmit(e) {
@@ -213,6 +225,23 @@ export default function LandingPage() {
     setSubmitting(false)
   }
 
+  async function handleReviewSubmit(e) {
+    e.preventDefault()
+    setReviewSubmitting(true)
+    try {
+      const res = await fetch(FORMSPREE_REVIEWS_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          ...reviewForm,
+          _subject: `[AOAI] New Review — ${reviewForm.name} (${reviewForm.business})`,
+        }),
+      })
+      if (res.ok) setReviewSubmitted(true)
+    } catch {}
+    setReviewSubmitting(false)
+  }
+
   const inputStyle = {
     width: '100%', padding: '12px 14px', borderRadius: '10px',
     border: '1.5px solid #E2E8F0', fontSize: '14px', color: '#0F1115',
@@ -232,7 +261,7 @@ export default function LandingPage() {
         padding: '9px 24px', textAlign: 'center', fontSize: '12px',
         fontWeight: 700, letterSpacing: '0.1em', color: '#0F1115', textTransform: 'uppercase',
       }}>
-        ✦ &nbsp; Grand Launch August 2026 — Pre-Launch Consultations Now Booking &nbsp; ✦
+        ✦ &nbsp; Grand Launch December 2026 — Pre-Launch Consultations Now Booking &nbsp; ✦
       </div>
 
       {/* ── Sticky Nav ──────────────────────────────────────────────────────── */}
@@ -298,7 +327,7 @@ export default function LandingPage() {
           padding: '7px 18px', fontSize: '11px', fontWeight: 700,
           letterSpacing: '0.12em', color: '#8A6B1A', textTransform: 'uppercase', zIndex: 20,
         }}>
-          🚀 Grand Launch August 2026
+          🚀 Grand Launch December 2026
         </div>
 
         <div className="ao-hero-content">
@@ -311,13 +340,6 @@ export default function LandingPage() {
               className="ao-logo-hero"
               style={{ opacity: 0.36 }}
             />
-
-            <p style={{
-              fontSize: '12px', fontWeight: 700, letterSpacing: '0.32em',
-              color: '#7A5C12', textTransform: 'uppercase', marginBottom: '16px',
-            }}>
-              AI SOLUTIONS
-            </p>
 
             <h1 style={{
               fontSize: 'clamp(36px, 5.5vw, 70px)',
@@ -402,7 +424,7 @@ export default function LandingPage() {
           <div style={{ textAlign: 'center', marginBottom: '60px' }}>
             <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.22em', color: '#D4AF37', textTransform: 'uppercase', marginBottom: '14px' }}>What We Build</p>
             <h2 style={{ fontSize: 'clamp(26px, 4vw, 46px)', fontWeight: 800, color: '#0F1115', marginBottom: '14px', letterSpacing: '-0.02em' }}>Full-Spectrum AI Services</h2>
-            <p style={{ fontSize: '16px', color: '#4A5568', fontWeight: 300, whiteSpace: 'nowrap', margin: '0 auto' }}>
+            <p style={{ fontSize: 'clamp(13px, 2vw, 16px)', color: '#4A5568', fontWeight: 300, lineHeight: 1.65, maxWidth: '600px', margin: '0 auto' }}>
               Everything your business needs to compete, automate, and grow in the AI era.
             </p>
             <div style={{ width: '52px', height: '3px', background: 'linear-gradient(90deg, #D4AF37, #E8C84A)', borderRadius: '4px', margin: '20px auto 0' }} />
@@ -418,6 +440,36 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
+
+      {/* ── Client Reviews ───────────────────────────────────────────────────── */}
+      {reviews.length > 0 && (
+        <section style={{ padding: '96px 24px 100px', background: '#fff' }}>
+          <div style={{ maxWidth: '1060px', margin: '0 auto' }}>
+            <div style={{ textAlign: 'center', marginBottom: '60px' }}>
+              <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.22em', color: '#D4AF37', textTransform: 'uppercase', marginBottom: '14px' }}>What Clients Say</p>
+              <h2 style={{ fontSize: 'clamp(26px, 4vw, 46px)', fontWeight: 800, color: '#0F1115', letterSpacing: '-0.02em' }}>Client Reviews</h2>
+              <div style={{ width: '52px', height: '3px', background: 'linear-gradient(90deg, #D4AF37, #E8C84A)', borderRadius: '4px', margin: '20px auto 0' }} />
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '24px', marginBottom: '72px' }}>
+              {reviews.map(r => (
+                <div key={r.id} style={{ background: 'linear-gradient(180deg, #F8FAFF 0%, #F0F5FF 100%)', borderRadius: '20px', padding: '32px 28px', border: '1px solid rgba(212,175,55,0.18)', boxShadow: '0 4px 24px rgba(0,0,0,0.04)' }}>
+                  <div style={{ display: 'flex', gap: '3px', marginBottom: '16px' }}>
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <span key={i} style={{ fontSize: '16px', color: i < r.rating ? '#D4AF37' : '#E2E8F0' }}>★</span>
+                    ))}
+                  </div>
+                  <p style={{ fontSize: '15px', color: '#2D3748', lineHeight: 1.75, fontWeight: 300, marginBottom: '24px', fontStyle: 'italic' }}>"{r.review}"</p>
+                  <div>
+                    <p style={{ fontSize: '14px', fontWeight: 700, color: '#0F1115' }}>{r.name}</p>
+                    {r.business && <p style={{ fontSize: '12px', color: '#718096', marginTop: '2px' }}>{r.business}</p>}
+                    <p style={{ fontSize: '11px', color: '#A0AEC0', marginTop: '6px' }}>{r.date}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ── Contact Section ──────────────────────────────────────────────────── */}
       <section id="contact" style={{ padding: '100px 24px 112px', background: 'linear-gradient(180deg, #F0F5FF 0%, #E8EFFF 100%)' }}>
@@ -578,6 +630,78 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* ── Leave a Review ───────────────────────────────────────────────────── */}
+      <section style={{ padding: '88px 24px 100px', background: '#fff' }}>
+        <div style={{ maxWidth: '560px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: '44px' }}>
+            <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.22em', color: '#D4AF37', textTransform: 'uppercase', marginBottom: '14px' }}>
+              Client Feedback
+            </p>
+            <h2 style={{ fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: 800, color: '#0F1115', letterSpacing: '-0.02em', marginBottom: '16px' }}>
+              Leave a Review
+            </h2>
+            <div style={{ width: '40px', height: '3px', background: 'linear-gradient(90deg, #D4AF37, #E8C84A)', borderRadius: '4px', margin: '0 auto 20px' }} />
+            <p style={{ fontSize: '14px', color: '#718096', lineHeight: 1.7, fontWeight: 300 }}>
+              Your feedback helps us grow. All reviews are reviewed before publishing.
+            </p>
+          </div>
+
+          <div style={{
+            background: 'linear-gradient(180deg, #F8FAFF 0%, #F0F5FF 100%)',
+            borderRadius: '24px', padding: '44px 36px',
+            border: '1px solid rgba(122,156,255,0.14)',
+            borderTop: '3px solid #D4AF37',
+            boxShadow: '0 12px 52px rgba(122,156,255,0.1)',
+          }}>
+            {reviewSubmitted ? (
+              <div style={{ textAlign: 'center', padding: '32px 0' }}>
+                <div style={{ fontSize: '48px', marginBottom: '16px' }}>✅</div>
+                <p style={{ fontSize: '18px', fontWeight: 800, color: '#0F1115', marginBottom: '8px' }}>Thank You!</p>
+                <p style={{ fontSize: '14px', color: '#718096', fontWeight: 300, lineHeight: 1.7 }}>
+                  Your review has been received and will be published once approved — typically within 24 hours.
+                </p>
+              </div>
+            ) : (
+              <form onSubmit={handleReviewSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <div>
+                  <label style={{ display: 'block', fontSize: '11px', fontWeight: 700, color: '#0F1115', marginBottom: '7px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>Full Name *</label>
+                  <input required placeholder="Jane Smith" value={reviewForm.name} onChange={e => setReviewForm(f => ({ ...f, name: e.target.value }))} style={inputStyle} onFocus={onFocus} onBlur={onBlur} />
+                </div>
+                <div>
+                  <label style={{ display: 'block', fontSize: '11px', fontWeight: 700, color: '#0F1115', marginBottom: '7px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>Company / Business</label>
+                  <input placeholder="Acme Corp (optional)" value={reviewForm.business} onChange={e => setReviewForm(f => ({ ...f, business: e.target.value }))} style={inputStyle} onFocus={onFocus} onBlur={onBlur} />
+                </div>
+                <div>
+                  <label style={{ display: 'block', fontSize: '11px', fontWeight: 700, color: '#0F1115', marginBottom: '10px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>Rating *</label>
+                  <div style={{ display: 'flex', gap: '6px' }}>
+                    {['1','2','3','4','5'].map(n => (
+                      <label key={n} style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px' }}>
+                        <input type="radio" name="rv-rating" value={n} checked={reviewForm.rating === n} onChange={e => setReviewForm(f => ({ ...f, rating: e.target.value }))} style={{ display: 'none' }} />
+                        <span style={{ fontSize: '28px', color: parseInt(n) <= parseInt(reviewForm.rating) ? '#D4AF37' : '#D1D9E8', transition: 'color 0.15s', lineHeight: 1 }}>★</span>
+                        <span style={{ fontSize: '11px', color: reviewForm.rating === n ? '#B8941F' : '#A0AEC0', fontWeight: reviewForm.rating === n ? 700 : 400 }}>{n}</span>
+                      </label>
+                    ))}
+                  </div>
+                </div>
+                <div>
+                  <label style={{ display: 'block', fontSize: '11px', fontWeight: 700, color: '#0F1115', marginBottom: '7px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>Your Review *</label>
+                  <textarea required rows={5} placeholder="Share your experience working with AOAI Solutions..." value={reviewForm.review} onChange={e => setReviewForm(f => ({ ...f, review: e.target.value }))} style={{ ...inputStyle, resize: 'vertical', minHeight: '110px', lineHeight: 1.65 }} onFocus={onFocus} onBlur={onBlur} />
+                </div>
+                <button type="submit" disabled={reviewSubmitting} style={{
+                  background: reviewSubmitting ? 'rgba(212,175,55,0.6)' : 'linear-gradient(135deg, #D4AF37, #E8C84A)',
+                  color: '#0F1115', padding: '14px 28px', borderRadius: '50px', fontWeight: 700,
+                  fontSize: '14px', border: 'none', cursor: reviewSubmitting ? 'not-allowed' : 'pointer',
+                  letterSpacing: '0.04em', boxShadow: '0 6px 20px rgba(212,175,55,0.3)',
+                  fontFamily: 'inherit', width: '100%',
+                }}>
+                  {reviewSubmitting ? 'Submitting…' : 'Submit Review →'}
+                </button>
+              </form>
+            )}
+          </div>
+        </div>
+      </section>
+
       {/* ── Final CTA Strip ───────────────────────────────────────────────────── */}
       <section style={{ background: 'linear-gradient(145deg, #C9D9FF 0%, #8AACFF 50%, #7A9CFF 100%)', padding: '80px 24px', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: 'radial-gradient(ellipse at 30% 50%, rgba(255,255,255,0.4) 0%, transparent 65%)' }} />
@@ -609,9 +733,6 @@ export default function LandingPage() {
       {/* ── Footer ──────────────────────────────────────────────────────────── */}
       <footer style={{ background: '#0F1115', color: '#fff', padding: '64px 24px 36px', textAlign: 'center' }}>
         <img src="/ao-logo.jpg" alt="AOAI Solutions" className="ao-logo-footer" />
-        <p style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.22em', color: 'rgba(212,175,55,0.8)', textTransform: 'uppercase', marginBottom: '10px' }}>
-          AI SOLUTIONS
-        </p>
         <p style={{ fontSize: '15px', color: 'rgba(255,255,255,0.55)', marginBottom: '36px', fontWeight: 300, maxWidth: '480px', margin: '0 auto 36px', lineHeight: 1.65 }}>
           End-to-end AI systems, automation, and digital infrastructure for modern businesses.
         </p>
@@ -631,7 +752,7 @@ export default function LandingPage() {
         </div>
         <div style={{ borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '24px' }}>
           <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.25)' }}>© 2026 AOAI Solutions. All rights reserved. | aoaisolutions.dev</p>
-          <p style={{ fontSize: '11px', color: 'rgba(255,255,255,0.15)', marginTop: '6px' }}>🚀 Grand Launch August 2026</p>
+          <p style={{ fontSize: '11px', color: 'rgba(255,255,255,0.15)', marginTop: '6px' }}>🚀 Grand Launch December 2026</p>
         </div>
       </footer>
 
