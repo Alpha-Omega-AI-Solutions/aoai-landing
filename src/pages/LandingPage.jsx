@@ -7,9 +7,12 @@
 
 import { useState, useEffect } from 'react'
 
-// ─── Formspree endpoints — replace placeholders before go-live ───────────────
-const FORMSPREE_ENDPOINT         = 'https://formspree.io/f/YOUR_FORMSPREE_ID'
-const FORMSPREE_REVIEWS_ENDPOINT = 'https://formspree.io/f/YOUR_REVIEWS_FORMSPREE_ID'
+// ─── AOAI backend — cross-origin, CORS-restricted to aoaisolutions.dev ────────
+// Lives in the separate `ao-ai-solutions` Vercel project. Override via
+// VITE_AOAI_API_BASE if that project's production URL ever changes.
+const API_BASE         = import.meta.env.VITE_AOAI_API_BASE || 'https://ao-ai-solutions-aoai.vercel.app'
+const INQUIRY_ENDPOINT = `${API_BASE}/api/public-inquiry`
+const REVIEW_ENDPOINT  = `${API_BASE}/api/public-review`
 // ─────────────────────────────────────────────────────────────────────────────
 
 const SERVICES = [
@@ -182,13 +185,13 @@ const LANDING_STYLES = `
 `
 
 export default function LandingPage() {
-  const [form, setForm] = useState({ name: '', company: '', email: '', phone: '', website: '', service: '', message: '' })
+  const [form, setForm] = useState({ name: '', company: '', email: '', phone: '', website: '', service: '', message: '', hp_field: '' })
   const [submitted, setSubmitted] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [formError, setFormError] = useState('')
   const [scrolled, setScrolled] = useState(false)
   const [reviews, setReviews] = useState([])
-  const [reviewForm, setReviewForm] = useState({ name: '', business: '', rating: '5', review: '' })
+  const [reviewForm, setReviewForm] = useState({ name: '', business: '', rating: '5', review: '', hp_field: '' })
   const [reviewSubmitted, setReviewSubmitted] = useState(false)
   const [reviewSubmitting, setReviewSubmitting] = useState(false)
 
@@ -210,16 +213,17 @@ export default function LandingPage() {
     setFormError('')
     setSubmitting(true)
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
+      const res = await fetch(INQUIRY_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           name: form.name, company: form.company, email: form.email,
           phone: form.phone, website: form.website, service: form.service, message: form.message,
-          _subject: `[AOAI] New Consultation Request — ${form.name}`,
+          hp_field: form.hp_field, sourcePage: window.location.pathname,
         }),
       })
-      if (res.ok) { setSubmitted(true) }
+      const data = await res.json().catch(() => ({}))
+      if (res.ok && data.success) { setSubmitted(true) }
       else { setFormError('Something went wrong. Please email us directly at michael.smith@aoaisolutions.dev') }
     } catch { setFormError('Network error. Please email michael.smith@aoaisolutions.dev') }
     setSubmitting(false)
@@ -229,15 +233,13 @@ export default function LandingPage() {
     e.preventDefault()
     setReviewSubmitting(true)
     try {
-      const res = await fetch(FORMSPREE_REVIEWS_ENDPOINT, {
+      const res = await fetch(REVIEW_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
-          ...reviewForm,
-          _subject: `[AOAI] New Review — ${reviewForm.name} (${reviewForm.business})`,
-        }),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...reviewForm, sourcePage: window.location.pathname }),
       })
-      if (res.ok) setReviewSubmitted(true)
+      const data = await res.json().catch(() => ({}))
+      if (res.ok && data.success) setReviewSubmitted(true)
     } catch {}
     setReviewSubmitting(false)
   }
@@ -509,6 +511,9 @@ export default function LandingPage() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+                  <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={form.hp_field}
+                    onChange={e => setForm(p => ({ ...p, hp_field: e.target.value }))}
+                    style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }} />
                   <div className="ao-form-grid-2">
                     {[
                       { key: 'name', label: 'Full Name *', placeholder: 'Jane Smith', type: 'text', required: true },
@@ -663,6 +668,9 @@ export default function LandingPage() {
               </div>
             ) : (
               <form onSubmit={handleReviewSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+                <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={reviewForm.hp_field}
+                  onChange={e => setReviewForm(f => ({ ...f, hp_field: e.target.value }))}
+                  style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }} />
                 <div>
                   <label style={{ display: 'block', fontSize: '11px', fontWeight: 700, color: '#0F1115', marginBottom: '7px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>Full Name *</label>
                   <input required placeholder="Jane Smith" value={reviewForm.name} onChange={e => setReviewForm(f => ({ ...f, name: e.target.value }))} style={inputStyle} onFocus={onFocus} onBlur={onBlur} />
