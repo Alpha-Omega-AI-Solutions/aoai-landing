@@ -10,7 +10,7 @@ import { useState, useEffect } from 'react'
 // ─── AOAI backend — cross-origin, CORS-restricted to aoaisolutions.dev ────────
 // Lives in the separate `ao-ai-solutions` Vercel project. Override via
 // VITE_AOAI_API_BASE if that project's production URL ever changes.
-const API_BASE         = import.meta.env.VITE_AOAI_API_BASE || 'https://ao-ai-solutions-aoai.vercel.app'
+const API_BASE         = import.meta.env.VITE_AOAI_API_BASE || 'https://api.aoaisolutions.dev'
 const INQUIRY_ENDPOINT = `${API_BASE}/api/public-inquiry`
 const REVIEW_ENDPOINT  = `${API_BASE}/api/public-review`
 // ─────────────────────────────────────────────────────────────────────────────
