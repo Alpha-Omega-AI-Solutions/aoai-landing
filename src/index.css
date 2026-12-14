@@ -1,2 +1,30 @@
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; padding: 0; }
+
+html { scroll-padding-top: 110px; }
+:focus-visible { outline: 3px solid #254b9c !important; outline-offset: 4px; }
+.skip-link { position: absolute; top: -100px; left: 16px; z-index: 1000; }
+.skip-link:focus { top: 12px; padding: 12px 20px; background: #fff; color: #0f1115; }
+.preview-notice { padding: 12px 24px !important; background: #e8efff; color: #1a2332; text-align: center; font-size: 14px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.review-rating { border: 0; min-width: 0; }
+.review-rating label { position: relative; min-width: 44px; min-height: 48px; justify-content: center; border-radius: 6px; }
+.review-rating label:focus-within { outline: 3px solid #254b9c; outline-offset: 3px; }
+.form-note { color: #526078; font-size: 13px; line-height: 1.6; }
+.form-error { color: #a32121; font-size: 14px; line-height: 1.6; }
+.ao-page input, .ao-page select, .ao-page textarea { font-size: 16px !important; }
+.ao-page input::placeholder, .ao-page textarea::placeholder { color: #637086; opacity: 1; }
+.ao-page button:disabled { cursor: not-allowed !important; }
+.ao-page [tabindex="-1"]:focus { outline-offset: 6px; }
+@media (max-width: 640px) {
+  .ao-page .ao-nav { padding: 12px 16px !important; gap: 8px; flex-wrap: wrap; }
+  .ao-nav > div:last-child { flex-wrap: wrap; }
+  .ao-page .ao-nav a { padding: 10px 12px !important; font-size: 12px !important; }
+  .ao-page .ao-form-card { padding: 28px 20px !important; }
+  .ao-page .ao-services-grid { grid-template-columns: minmax(0, 1fr); }
+  .ao-page .ao-contact-layout > * { min-width: 0; }
+  .ao-page main > section { scroll-margin-top: 110px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}

@@ -17,4 +17,4 @@ Disallow: /admin/
 Disallow: /api/
 
 # Sitemap location — submit this URL in Google Search Console
-Sitemap: https://aoaisolutions.dev/sitemap.xml
+Sitemap: https://www.aoaisolutions.dev/sitemap.xml

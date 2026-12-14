@@ -1,0 +1,50 @@
+[
+  {
+    "path": "index.html",
+    "status": "200",
+    "matchesTestedBuild": false,
+    "sha256": "6AC0F82A6900C3397A93CB6998644C9292E0B433F4367C43931885ADE60D9ACA",
+    "matchesTestedBuildWithVercelToolbar": true,
+    "platformAddition": "Vercel feedback toolbar script only",
+    "noindex": true
+  },
+  {
+    "path": "catalog.html",
+    "status": "200",
+    "matchesTestedBuild": false,
+    "sha256": "DF0183B31F8A16E4D7E87870B8E655B5179CB6EE8A22FEFA552A887F307A5596",
+    "matchesTestedBuildWithVercelToolbar": true,
+    "platformAddition": "Vercel feedback toolbar script only",
+    "noindex": true
+  },
+  {
+    "path": "robots.txt",
+    "status": "200",
+    "matchesTestedBuild": true,
+    "sha256": "331EA9090DB0C9F6F597BD9840FD5B171830F6E0B3BA1CB24DFA91F0C95AEDC1"
+  },
+  {
+    "path": "sitemap.xml",
+    "status": "200",
+    "matchesTestedBuild": true,
+    "sha256": "C617A05E4081AC0B7E2BAB4EE260C1D95DDBD4147ABB3175DB3940067F90AE51"
+  },
+  {
+    "path": "reviews.json",
+    "status": "200",
+    "matchesTestedBuild": true,
+    "sha256": "37517E5F3DC66819F61F5A7BB8ACE1921282415F10551D2DEFA5C3EB0985B570"
+  },
+  {
+    "path": "assets/index-B6qc6ueL.js",
+    "status": "200",
+    "matchesTestedBuild": true,
+    "sha256": "2A852E54DC0C45CA2B72C06B50AD6575CA4ABF4724625F465443813988A59B74"
+  },
+  {
+    "path": "assets/index-DdX7o09v.css",
+    "status": "200",
+    "matchesTestedBuild": true,
+    "sha256": "085095658269FDE9C29E734FB22139BBD36101CE8DDBF079708916AD2B82BF7D"
+  }
+]

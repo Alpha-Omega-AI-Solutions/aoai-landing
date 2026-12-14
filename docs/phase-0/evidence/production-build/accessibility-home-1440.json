@@ -1,0 +1,1446 @@
+{
+  "capturedAt": "2026-12-14T19:36:41.992Z",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"background: linear-g...\">",
+                  "target": [
+                    ".ao-page > div"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"background: linear-g...\">",
+          "target": [
+            ".ao-page > div"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.8pt (13px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"#contact\" style=\"background: linear-g...\">",
+                  "target": [
+                    "div:nth-child(2) > a[href$=\"#contact\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#contact\" style=\"background: linear-g...\">",
+          "target": [
+            "div:nth-child(2) > a[href$=\"#contact\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "52.5pt (70px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; top: 50%; left: 15%; transform: translate(-50%, -50%); width: 700px; height: 600px; background: radial-gradient(rgba(255, 255, 255, 0.28) 0%, transparent 65%); pointer-events: none; z-index: 2;\"></div>",
+                  "target": [
+                    ".ao-hero-section > div:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h1 style=\"font-size: clamp(36px, 5.5vw, 70px); font-weight: 800; line-height: 1.08; color: rgb(15, 17, 21); margin-bottom: 20px; letter-spacing: -0.02em;\">Alpha Omega<br>Artificial Intelligence</h1>",
+          "target": [
+            "h1"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; top: 50%; left: 15%; transform: translate(-50%, -50%); width: 700px; height: 600px; background: radial-gradient(rgba(255, 255, 255, 0.28) 0%, transparent 65%); pointer-events: none; z-index: 2;\"></div>",
+                  "target": [
+                    ".ao-hero-section > div:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: clamp(15px, 1.9vw, 20px); color: rgb(26, 35, 50); margin-bottom: 8px; font-weight: 400; line-height: 1.55;\">End-to-end AI systems, automation, lead capture,</p>",
+          "target": [
+            ".ao-hero-inner > p:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "13.5pt (18px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; top: 50%; left: 15%; transform: translate(-50%, -50%); width: 700px; height: 600px; background: radial-gradient(rgba(255, 255, 255, 0.28) 0%, transparent 65%); pointer-events: none; z-index: 2;\"></div>",
+                  "target": [
+                    ".ao-hero-section > div:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: clamp(14px, 1.7vw, 18px); color: rgb(45, 55, 72); margin-bottom: 40px; font-weight: 400;\">and digital infrastructure for modern businesses.</p>",
+          "target": [
+            ".ao-hero-inner > p:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"#contact\" ...>",
+                  "target": [
+                    ".ao-cta-row > a[href$=\"#contact\"]:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#contact\" ...>",
+          "target": [
+            ".ao-cta-row > a[href$=\"#contact\"]:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"#contact\" style=\"border: 2px solid rgba(15, 17, 21, 0.35); color: rgb(15, 17, 21); padding: 15px 32px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; background: rgba(255, 255, 255, 0.58); backdrop-filter: blur(4px);\">Request Proposal</a>",
+                  "target": [
+                    ".ao-cta-row > a[href$=\"#contact\"]:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div style=\"position: absolute; top: 50%; left: 15%; transform: translate(-50%, -50%); width: 700px; height: 600px; background: radial-gradient(rgba(255, 255, 255, 0.28) 0%, transparent 65%); pointer-events: none; z-index: 2;\"></div>",
+                  "target": [
+                    ".ao-hero-section > div:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#contact\" style=\"border: 2px solid rgba(15, 17, 21, 0.35); color: rgb(15, 17, 21); padding: 15px 32px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; background: rgba(255, 255, 255, 0.58); backdrop-filter: blur(4px);\">Request Proposal</a>",
+          "target": [
+            ".ao-cta-row > a[href$=\"#contact\"]:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"tel:2024253161\" style=\"border: 2px solid rgba(212, 175, 55, 0.55); color: rgb(122, 92, 18); padding: 15px 32px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(4px);\">📞 Contact Directly</a>",
+                  "target": [
+                    ".ao-cta-row > a[href=\"tel:2024253161\"]"
+                  ]
+                },
+                {
+                  "html": "<div style=\"position: absolute; top: 50%; left: 15%; transform: translate(-50%, -50%); width: 700px; height: 600px; background: radial-gradient(rgba(255, 255, 255, 0.28) 0%, transparent 65%); pointer-events: none; z-index: 2;\"></div>",
+                  "target": [
+                    ".ao-hero-section > div:nth-child(3)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"tel:2024253161\" style=\"border: 2px solid rgba(212, 175, 55, 0.55); color: rgb(122, 92, 18); padding: 15px 32px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(4px);\">📞 Contact Directly</a>",
+          "target": [
+            ".ao-cta-row > a[href=\"tel:2024253161\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">⚡ &nbsp; Workflow Automation</div>",
+                  "target": [
+                    ".ao-badge-row > div:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"ao-hero-overlay\"></div>",
+                  "target": [
+                    ".ao-hero-overlay"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">⚡ &nbsp; Workflow Automation</div>",
+          "target": [
+            ".ao-badge-row > div:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">🤖 &nbsp; AI Integrations</div>",
+                  "target": [
+                    ".ao-badge-row > div:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"ao-hero-overlay\"></div>",
+                  "target": [
+                    ".ao-hero-overlay"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">🤖 &nbsp; AI Integrations</div>",
+          "target": [
+            ".ao-badge-row > div:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">📍 &nbsp; DC Metro Area</div>",
+                  "target": [
+                    ".ao-badge-row > div:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"ao-hero-overlay\"></div>",
+                  "target": [
+                    ".ao-hero-overlay"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">📍 &nbsp; DC Metro Area</div>",
+          "target": [
+            ".ao-badge-row > div:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">🔗 &nbsp; Connected Systems</div>",
+                  "target": [
+                    ".ao-badge-row > div:nth-child(4)"
+                  ]
+                },
+                {
+                  "html": "<div class=\"ao-hero-overlay\"></div>",
+                  "target": [
+                    ".ao-hero-overlay"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"background: rgba(255, 255, 255, 0.7); border: 1px solid rgba(212, 175, 55, 0.32); backdrop-filter: blur(8px); border-radius: 50px; padding: 8px 16px; font-size: 12px; font-weight: 500; color: rgb(15, 17, 21);\">🔗 &nbsp; Connected Systems</div>",
+          "target": [
+            ".ao-badge-row > div:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"services\" style=\"padding: 80px 24px 100px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#services"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: 11px; font-weight: 700; letter-spacing: 0.22em; color: rgb(122, 92, 18); text-transform: uppercase; margin-bottom: 14px;\">What We Build</p>",
+          "target": [
+            "#services > div > div:nth-child(1) > p:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "34.5pt (46px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"services\" style=\"padding: 80px 24px 100px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#services"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 style=\"font-size: clamp(26px, 4vw, 46px); font-weight: 800; color: rgb(15, 17, 21); margin-bottom: 14px; letter-spacing: -0.02em;\">Full-Spectrum AI Services</h2>",
+          "target": [
+            "#services > div > div:nth-child(1) > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"services\" style=\"padding: 80px 24px 100px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#services"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: clamp(13px, 2vw, 16px); color: rgb(74, 85, 104); font-weight: 400; line-height: 1.65; max-width: 600px; margin: 0px auto;\">Everything your business needs to compete, automate, and grow in the AI era.</p>",
+          "target": [
+            "#services > div > div:nth-child(1) > p:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"contact\" style=\"padding: 100px 24px 112px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#contact"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: 11px; font-weight: 700; letter-spacing: 0.22em; color: rgb(122, 92, 18); text-transform: uppercase; margin-bottom: 14px;\">Start Your Growth Journey</p>",
+          "target": [
+            "#contact > div > div:nth-child(1) > p:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "36.0pt (48px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"contact\" style=\"padding: 100px 24px 112px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#contact"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 style=\"font-size: clamp(28px, 4vw, 48px); font-weight: 800; color: rgb(15, 17, 21); margin-bottom: 14px; letter-spacing: -0.02em;\">Let's Build Smarter Systems Together</h2>",
+          "target": [
+            "#contact > div > div:nth-child(1) > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section id=\"contact\" style=\"padding: 100px 24px 112px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#contact"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: 16px; color: rgb(74, 85, 104); font-weight: 400; line-height: 1.7; max-width: 560px; margin: 0px auto;\">Tell us where your business is today, what you want to improve, and where you want to grow. AOAI Solutions will help identify the best path forward.</p>",
+          "target": [
+            "#contact > div > div:nth-child(1) > p:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<button type=\"submit\" style=\"background: linear-g...\">",
+                  "target": [
+                    "form[aria-label=\"Consultation request\"] > button"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<button type=\"submit\" style=\"background: linear-g...\">",
+          "target": [
+            "form[aria-label=\"Consultation request\"] > button"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"tel:2024253161\" style=\"display: block; back...\">",
+                  "target": [
+                    "div:nth-child(1) > a[href=\"tel:2024253161\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"tel:2024253161\" style=\"display: block; back...\">",
+          "target": [
+            "div:nth-child(1) > a[href=\"tel:2024253161\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: rgb(74, 85, 104); background: rgba(122, 156, 255, 0.07); border-radius: 50px; padding: 5px 12px; border: 1px solid rgba(122, 156, 255, 0.13);\">📍 DC Metro Area</div>",
+                  "target": [
+                    ".ao-contact-layout > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.8); border-radius: 18px; padding: 20px 24px; border: 1px solid rgba(122, 156, 255, 0.13); backdrop-filter: blur(8px);\">",
+                  "target": [
+                    ".ao-contact-layout > div:nth-child(2) > div:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<section id=\"contact\" style=\"padding: 100px 24px 112px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#contact"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: rgb(74, 85, 104); background: rgba(122, 156, 255, 0.07); border-radius: 50px; padding: 5px 12px; border: 1px solid rgba(122, 156, 255, 0.13);\">📍 DC Metro Area</div>",
+          "target": [
+            ".ao-contact-layout > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: rgb(74, 85, 104); background: rgba(122, 156, 255, 0.07); border-radius: 50px; padding: 5px 12px; border: 1px solid rgba(122, 156, 255, 0.13);\">🤝 Discovery First</div>",
+                  "target": [
+                    ".ao-contact-layout > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<div style=\"background: rgba(255, 255, 255, 0.8); border-radius: 18px; padding: 20px 24px; border: 1px solid rgba(122, 156, 255, 0.13); backdrop-filter: blur(8px);\">",
+                  "target": [
+                    ".ao-contact-layout > div:nth-child(2) > div:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<section id=\"contact\" style=\"padding: 100px 24px 112px; background: linear-gradient(rgb(240, 245, 255) 0%, rgb(232, 239, 255) 100%);\">",
+                  "target": [
+                    "#contact"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div style=\"display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: rgb(74, 85, 104); background: rgba(122, 156, 255, 0.07); border-radius: 50px; padding: 5px 12px; border: 1px solid rgba(122, 156, 255, 0.13);\">🤝 Discovery First</div>",
+          "target": [
+            ".ao-contact-layout > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<label for=\"review-name\" style=\"display: block; font-size: 11px; font-weight: 700; color: rgb(15, 17, 21); margin-bottom: 7px; letter-spacing: 0.08em; text-transform: uppercase;\">Full Name *</label>",
+          "target": [
+            "label[for=\"review-name\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<label for=\"review-business\" style=\"display: block; font-size: 11px; font-weight: 700; color: rgb(15, 17, 21); margin-bottom: 7px; letter-spacing: 0.08em; text-transform: uppercase;\">Company / Business</label>",
+          "target": [
+            "label[for=\"review-business\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<legend style=\"display: block; font-size: 11px; font-weight: 700; color: rgb(15, 17, 21); margin-bottom: 10px; letter-spacing: 0.08em; text-transform: uppercase;\">Rating *</legend>",
+          "target": [
+            "legend"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "messageKey": "nonBmp"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content contains only non-text characters"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 28px; color: rgb(212, 175, 55); transition: color 0.15s; line-height: 1;\">★</span>",
+          "target": [
+            "label:nth-child(1) > span:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "normal",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 11px; color: rgb(82, 96, 120); font-weight: 400;\">1</span>",
+          "target": [
+            "label:nth-child(1) > span:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "messageKey": "nonBmp"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content contains only non-text characters"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 28px; color: rgb(212, 175, 55); transition: color 0.15s; line-height: 1;\">★</span>",
+          "target": [
+            "label:nth-child(2) > span:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "normal",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 11px; color: rgb(82, 96, 120); font-weight: 400;\">2</span>",
+          "target": [
+            "label:nth-child(2) > span:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "messageKey": "nonBmp"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content contains only non-text characters"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 28px; color: rgb(212, 175, 55); transition: color 0.15s; line-height: 1;\">★</span>",
+          "target": [
+            "label:nth-child(3) > span:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "normal",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 11px; color: rgb(82, 96, 120); font-weight: 400;\">3</span>",
+          "target": [
+            "label:nth-child(3) > span:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "messageKey": "nonBmp"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content contains only non-text characters"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 28px; color: rgb(212, 175, 55); transition: color 0.15s; line-height: 1;\">★</span>",
+          "target": [
+            "label:nth-child(4) > span:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "normal",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 11px; color: rgb(82, 96, 120); font-weight: 400;\">4</span>",
+          "target": [
+            "label:nth-child(4) > span:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "messageKey": "nonBmp"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content contains only non-text characters"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 28px; color: rgb(212, 175, 55); transition: color 0.15s; line-height: 1;\">★</span>",
+          "target": [
+            "label:nth-child(5) > span:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span style=\"font-size: 11px; color: rgb(122, 92, 18); font-weight: 700;\">5</span>",
+          "target": [
+            "label:nth-child(5) > span:nth-child(3)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<label for=\"review-text\" style=\"display: block; font-size: 11px; font-weight: 700; color: rgb(15, 17, 21); margin-bottom: 7px; letter-spacing: 0.08em; text-transform: uppercase;\">Your Review *</label>",
+          "target": [
+            "label[for=\"review-text\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.8pt (13px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"ao-form-card\" style=\"background: linear-g...\">",
+                  "target": [
+                    "#leave-review > div > .ao-form-card"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"form-note\">Approved reviews may display your name, business, rating and review text.</p>",
+          "target": [
+            "form[aria-label=\"Submit a review\"] > .form-note"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<button type=\"submit\" style=\"background: linear-g...\">",
+                  "target": [
+                    "form[aria-label=\"Submit a review\"] > button"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<button type=\"submit\" style=\"background: linear-g...\">",
+          "target": [
+            "form[aria-label=\"Submit a review\"] > button"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "8.3pt (11px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; inset: 0px; pointer-events: none; background: radial-gradient(at 30% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 65%);\"></div>",
+                  "target": [
+                    "section:nth-child(6) > div:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: 11px; font-weight: 700; letter-spacing: 0.22em; color: rgb(26, 35, 50); text-transform: uppercase;\">Growth · Automation · Digital Transformation</p>",
+          "target": [
+            "section:nth-child(6) > div:nth-child(2) > div:nth-child(1) > p"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "33.0pt (44px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; inset: 0px; pointer-events: none; background: radial-gradient(at 30% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 65%);\"></div>",
+                  "target": [
+                    "section:nth-child(6) > div:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 style=\"font-size: clamp(26px, 4vw, 44px); font-weight: 800; color: rgb(15, 17, 21); letter-spacing: -0.02em; line-height: 1.12;\">Ready to Build <em style=\"font-style: normal; color: rgb(26, 35, 50);\">Smarter</em> Growth Systems?</h2>",
+          "target": [
+            "div:nth-child(2) > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "33.0pt (44px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; inset: 0px; pointer-events: none; background: radial-gradient(at 30% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 65%);\"></div>",
+                  "target": [
+                    "section:nth-child(6) > div:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<em style=\"font-style: normal; color: rgb(26, 35, 50);\">Smarter</em>",
+          "target": [
+            "em"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div style=\"position: absolute; inset: 0px; pointer-events: none; background: radial-gradient(at 30% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 65%);\"></div>",
+                  "target": [
+                    "section:nth-child(6) > div:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p style=\"font-size: 16px; color: rgb(26, 35, 50); font-weight: 400; line-height: 1.75; max-width: 520px;\">AOAI Solutions helps businesses move beyond disconnected tools and into scalable systems that create measurable, compounding growth.</p>",
+          "target": [
+            "section:nth-child(6) > div:nth-child(2) > p"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"#contact\" ...>",
+                  "target": [
+                    "div:nth-child(2) > div:nth-child(4) > a[href$=\"#contact\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#contact\" ...>",
+          "target": [
+            "div:nth-child(2) > div:nth-child(4) > a[href$=\"#contact\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"tel:2024253161\" style=\"background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(212, 175, 55, 0.4); color: rgb(15, 17, 21); padding: 15px 28px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none;\">📞 202.425.3161</a>",
+                  "target": [
+                    "div:nth-child(2) > div:nth-child(4) > a[href=\"tel:2024253161\"]"
+                  ]
+                },
+                {
+                  "html": "<div style=\"position: absolute; inset: 0px; pointer-events: none; background: radial-gradient(at 30% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 65%);\"></div>",
+                  "target": [
+                    "section:nth-child(6) > div:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"tel:2024253161\" style=\"background: rgba(255, 255, 255, 0.75); border: 1px solid rgba(212, 175, 55, 0.4); color: rgb(15, 17, 21); padding: 15px 28px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none;\">📞 202.425.3161</a>",
+          "target": [
+            "div:nth-child(2) > div:nth-child(4) > a[href=\"tel:2024253161\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        }
+      ]
+    }
+  ]
+}

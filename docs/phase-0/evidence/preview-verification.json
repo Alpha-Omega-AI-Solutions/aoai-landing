@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-12-14T19:24:56.480Z",
+  "deploymentId": "dpl_3GcLbK4kFD43SENet8ubNW2VjAXQ",
+  "url": "https://aoai-landing-9jzcsfavg-aoai.vercel.app",
+  "readyState": "READY",
+  "target": null,
+  "source": "cli",
+  "aliases": [],
+  "projectId": "prj_WX1OnKacpdwVMFzOUSh8JQy5CtnD",
+  "ssoProtection": {
+    "enabled": true,
+    "deploymentType": "all_except_custom_domains"
+  },
+  "unauthenticatedStatus": 302,
+  "production": {
+    "alias": "www.aoaisolutions.dev",
+    "deploymentId": "dpl_83ivA168RpbUqqRnKYC3z6FTG1ut",
+    "unchanged": true
+  },
+  "httpChecks": "preview-http-checks.json",
+  "notes": [
+    "Authenticated MCP fetch returned 403; authenticated CLI requests verified all seven paths.",
+    "CLI generated a project automation bypass credential automatically; its value was not printed or stored in case-study files. Sign-in protection remains enabled.",
+    "All static payloads match the tested build; HTML has only Vercel's appended feedback toolbar.",
+    "No real form submissions; preview submission guards passed local browser tests."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "measuredAt": "2026-12-14T19:24:41.109Z",
+  "assets": [
+    {
+      "file": "index-B6qc6ueL.js",
+      "bytes": 176240,
+      "gzipBytes": 54138
+    },
+    {
+      "file": "index-DdX7o09v.css",
+      "bytes": 1774,
+      "gzipBytes": 791
+    }
+  ],
+  "images": [
+    {
+      "file": "ao-logo.jpg",
+      "bytes": 26892
+    },
+    {
+      "file": "aoai-bubble-logo.jpeg",
+      "bytes": 36120
+    },
+    {
+      "file": "aoai-preview.jpeg",
+      "bytes": 36120
+    },
+    {
+      "file": "hero-launch.jpg",
+      "bytes": 26892
+    },
+    {
+      "file": "logo-brand.png",
+      "bytes": 105717
+    },
+    {
+      "file": "logo-transparent.png",
+      "bytes": 105717
+    },
+    {
+      "file": "logo-white.png",
+      "bytes": 52536
+    },
+    {
+      "file": "og-image.jpeg",
+      "bytes": 36120
+    }
+  ],
+  "limits": "Artifact byte sizes only. No Lighthouse score, throttled runtime baseline, or field Core Web Vitals were measured."
+}

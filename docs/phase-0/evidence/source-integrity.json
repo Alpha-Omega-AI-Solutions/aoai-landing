@@ -1,0 +1,200 @@
+{
+  "recordedAt": "2026-12-14T19:21:21.199Z",
+  "sourceCommit": "b018913fb050f541c574c7ae9d98cffd294a4a34",
+  "productionBaselineDeployment": "dpl_83ivA168RpbUqqRnKYC3z6FTG1ut",
+  "originalAssetsUnchanged": true,
+  "assets": [
+    {
+      "path": "public/ao-logo.jpg",
+      "sha256": "f9421a5eece1469ed77fddc8c0c873349680ff60d1cc32185324a24c1dd47712",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/aoai-bubble-logo.jpeg",
+      "sha256": "476bd3ba9570c8a4619f0b23588e21641064dea915ae8aabf79e6aba6a2de4d6",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/aoai-preview.jpeg",
+      "sha256": "476bd3ba9570c8a4619f0b23588e21641064dea915ae8aabf79e6aba6a2de4d6",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/hero-launch.jpg",
+      "sha256": "f9421a5eece1469ed77fddc8c0c873349680ff60d1cc32185324a24c1dd47712",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/logo-brand.png",
+      "sha256": "4590f4125f5cb24c247cef24efd96f3347c8e9d8a752112904f7ca628de4989e",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/logo-transparent.png",
+      "sha256": "4590f4125f5cb24c247cef24efd96f3347c8e9d8a752112904f7ca628de4989e",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/logo-white.png",
+      "sha256": "cc24415f1954b5df9db84c6bc856d790dd76aee092380cdfc96337b9c6b768a3",
+      "unchangedFromSource": true
+    },
+    {
+      "path": "public/og-image.jpeg",
+      "sha256": "476bd3ba9570c8a4619f0b23588e21641064dea915ae8aabf79e6aba6a2de4d6",
+      "unchangedFromSource": true
+    }
+  ],
+  "pricesUnchanged": true,
+  "originalPrices": [
+    "$750",
+    "$2,500",
+    "$3,000",
+    "$4,500",
+    "$3,500",
+    "$5,000",
+    "$10,000",
+    "$18,500",
+    "$2,500",
+    "$5,000",
+    "$10,000",
+    "$10,000",
+    "$1,000",
+    "$500",
+    "$1,000",
+    "$1,500"
+  ],
+  "currentPrices": [
+    "$750",
+    "$2,500",
+    "$3,000",
+    "$4,500",
+    "$3,500",
+    "$5,000",
+    "$10,000",
+    "$18,500",
+    "$2,500",
+    "$5,000",
+    "$10,000",
+    "$10,000",
+    "$1,000",
+    "$500",
+    "$1,000",
+    "$1,500"
+  ],
+  "screenshots": [
+    {
+      "file": "after-catalog-1440.png",
+      "sha256": "a8404c7da7018d9b62d01786555fdcc21b51c845cd1b388b71800a1756cc9263",
+      "width": 1440,
+      "height": 8942,
+      "modifiedAt": "2026-12-14T19:17:49.973Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-catalog-390.png",
+      "sha256": "0c2fe8d841104ea62bae5810f71bee85a5258f5c7f78659aad594e446d010590",
+      "width": 390,
+      "height": 16571,
+      "modifiedAt": "2026-12-14T19:17:35.021Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-catalog-viewport-1440.png",
+      "sha256": "9a64c4b47671954904db0b8c0c2eabaf2c94914a0ede9fad77a42f4d93a78230",
+      "width": 1440,
+      "height": 900,
+      "modifiedAt": "2026-12-14T19:17:50.532Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-catalog-viewport-390.png",
+      "sha256": "a6ca6233fd8e3691221d35ccfacf723cf2cfed9dadb36e28a881e88239e1ecd9",
+      "width": 390,
+      "height": 900,
+      "modifiedAt": "2026-12-14T19:17:35.236Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-home-1440.png",
+      "sha256": "0c2ea93e53132c314130aaf5c549b64e573939aecd863f7c212412e3c90bccc2",
+      "width": 1440,
+      "height": 5659,
+      "modifiedAt": "2026-12-14T19:17:44.141Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-home-390.png",
+      "sha256": "47eaf2659604dfe6605bba49c94169d22b59a593bc0408335ae993df8a5f0851",
+      "width": 390,
+      "height": 8105,
+      "modifiedAt": "2026-12-14T19:17:30.611Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-home-viewport-1440.png",
+      "sha256": "933b9e474925589c120d08c81fed221cbf8896f0ad674fdcc0180fe654eaf622",
+      "width": 1440,
+      "height": 900,
+      "modifiedAt": "2026-12-14T19:17:44.877Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "after-home-viewport-390.png",
+      "sha256": "4e2cfa3f296b90a08e0e24ed333a8b5563a9d320db85a53f3c5d012185dafe9f",
+      "width": 390,
+      "height": 900,
+      "modifiedAt": "2026-12-14T19:17:30.783Z",
+      "provenance": "Restored preview working tree"
+    },
+    {
+      "file": "before-production-home-1440.png",
+      "sha256": "a0e6bd6a2c5f9c6de4aba1eface093f9e06c5e398da738b427da90b19c8f4c48",
+      "width": 1440,
+      "height": 8921,
+      "modifiedAt": "2026-12-11T17:03:22.344Z",
+      "provenance": "Production homepage, December 11 capture"
+    },
+    {
+      "file": "before-production-home-390.png",
+      "sha256": "9ba88ea6dbe17541f209ad39ba4ad8cb03e30217e1dd6ce66760d2a888bf38c1",
+      "width": 390,
+      "height": 12996,
+      "modifiedAt": "2026-12-11T17:01:38.799Z",
+      "provenance": "Production homepage, December 11 capture"
+    },
+    {
+      "file": "before-recovered-catalog-1440.png",
+      "sha256": "c048062039483e61228dcc2a8b420ab2688b89578188fda74d37a04d73b06b47",
+      "width": 1440,
+      "height": 9151,
+      "modifiedAt": "2026-12-11T17:03:18.784Z",
+      "provenance": "Recovered standalone source b018913fb050f541c574c7ae9d98cffd294a4a34"
+    },
+    {
+      "file": "before-recovered-catalog-390.png",
+      "sha256": "d780c9763f29f272e3d34d96d5022384156b78334ac3a4c9e4789f61ab1c564c",
+      "width": 390,
+      "height": 17014,
+      "modifiedAt": "2026-12-11T17:01:36.842Z",
+      "provenance": "Recovered standalone source b018913fb050f541c574c7ae9d98cffd294a4a34"
+    },
+    {
+      "file": "before-recovered-home-1440.png",
+      "sha256": "f3d4a6209dc3a2da8302bbb10f5359d27850902b13ae898d03719a627606fc05",
+      "width": 1440,
+      "height": 5477,
+      "modifiedAt": "2026-12-11T17:03:15.184Z",
+      "provenance": "Recovered standalone source b018913fb050f541c574c7ae9d98cffd294a4a34"
+    },
+    {
+      "file": "before-recovered-home-390.png",
+      "sha256": "8e2937ca7facedb090bf7ce50d827b05dfa1821b7fa28cbe6800b0a1c7c2ba94",
+      "width": 390,
+      "height": 7969,
+      "modifiedAt": "2026-12-11T17:03:24.366Z",
+      "provenance": "Recovered standalone source b018913fb050f541c574c7ae9d98cffd294a4a34"
+    }
+  ],
+  "baselineLogNote": "baseline.json preserves interrupted capture attempts; screenshot presence and hashes are independently recorded here."
+}

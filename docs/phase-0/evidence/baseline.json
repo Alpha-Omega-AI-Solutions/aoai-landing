@@ -1,0 +1,64 @@
+[
+  {
+    "name": "recovered-home",
+    "url": "http://127.0.0.1:5173/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "status": 200,
+    "title": "",
+    "capturedAt": "2026-12-11T17:01:33.192Z"
+  },
+  {
+    "name": "recovered-catalog",
+    "url": "http://127.0.0.1:5173/catalog.html",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "error": "page.goto: Page crashed\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:5173/catalog.html\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+    "name": "production-home",
+    "url": "https://www.aoaisolutions.dev/",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "error": "page.goto: Page crashed\nCall log:\n\u001b[2m  - navigating to \"https://www.aoaisolutions.dev/\", waiting until \"networkidle\"\u001b[22m\n"
+  },
+  {
+    "name": "recovered-home",
+    "url": "http://127.0.0.1:5173/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "status": 200,
+    "title": "AOAI Solutions — AI Systems & Automation | Washington DC",
+    "capturedAt": "2026-12-11T17:01:35.053Z"
+  },
+  {
+    "name": "recovered-catalog",
+    "url": "http://127.0.0.1:5173/catalog.html",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "status": 200,
+    "title": "AOAI Solutions — Service & Pricing Catalog 2026",
+    "capturedAt": "2026-12-11T17:01:36.850Z"
+  },
+  {
+    "name": "production-home",
+    "url": "https://www.aoaisolutions.dev/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "status": 200,
+    "title": "AO AI Solutions — AI-Powered Business Systems",
+    "capturedAt": "2026-12-11T17:01:38.805Z"
+  }
+]

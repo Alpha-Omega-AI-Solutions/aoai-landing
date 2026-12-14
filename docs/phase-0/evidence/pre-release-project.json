@@ -1,0 +1,27 @@
+﻿{
+    "id":  "prj_WX1OnKacpdwVMFzOUSh8JQy5CtnD",
+    "link":  {
+                 "type":  "github",
+                 "repo":  "AO-AI-Solutions",
+                 "org":  "Alpha-Omega-AI-Solutions",
+                 "repoId":  1173138797,
+                 "productionBranch":  "main"
+             },
+    "crons":  {
+                  "enabledAt":  1779928531060,
+                  "disabledAt":  null,
+                  "updatedAt":  1796186777847,
+                  "deploymentId":  "dpl_83ivA168RpbUqqRnKYC3z6FTG1ut",
+                  "definitions":  [
+                                      {
+                                          "host":  "aoai-landing-8r6ltylur-aoai.vercel.app",
+                                          "path":  "/api/system-health",
+                                          "schedule":  "17 9 * * *"
+                                      }
+                                  ]
+              },
+    "buildCommand":  null,
+    "outputDirectory":  null,
+    "rootDirectory":  null,
+    "autoAssignCustomDomains":  true
+}
