@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Consultation request",
+    "errorFeedback": true,
+    "retainedInput": true,
+    "retryEnabled": true
+  },
+  {
+    "name": "Submit a review",
+    "errorFeedback": true,
+    "retainedInput": true,
+    "retryEnabled": true
+  },
+  {
+    "asset": "ao-logo.jpg",
+    "originalBytes": true
+  },
+  {
+    "asset": "aoai-bubble-logo.jpeg",
+    "originalBytes": true
+  },
+  {
+    "asset": "og-image.jpeg",
+    "originalBytes": true
+  },
+  {
+    "asset": "hero-launch.jpg",
+    "originalBytes": true
+  }
+]

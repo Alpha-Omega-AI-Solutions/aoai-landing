@@ -1,0 +1,65 @@
+{
+  "marker": "AOAI PHASE0 TEST 20261216T135652",
+  "deployment": "dpl_C8KcuKLpAnG1MueJQ3q8jsjf99T9",
+  "checks": [
+    {
+      "name": "Apex, SEO, legacy route and public assets",
+      "status": "PASS"
+    },
+    {
+      "name": "desktop layout, navigation and screenshots",
+      "status": "PASS"
+    },
+    {
+      "name": "tablet layout, navigation and screenshots",
+      "status": "PASS"
+    },
+    {
+      "name": "mobile layout, navigation and screenshots",
+      "status": "PASS"
+    },
+    {
+      "name": "Backend validation and honeypots",
+      "status": "PASS"
+    },
+    {
+      "name": "Contact live submission and confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Consultation live submission and confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Review live submission and confirmation",
+      "status": "PASS"
+    },
+    {
+      "name": "Public review feed excludes test",
+      "status": "PASS"
+    }
+  ],
+  "submissions": [
+    {
+      "name": "Contact",
+      "label": "AOAI PHASE0 TEST 20261216T135652 Contact",
+      "status": 200,
+      "success": true,
+      "id": "06517682-10bf-4f4c-9d39-b9f940458a7e"
+    },
+    {
+      "name": "Consultation",
+      "label": "AOAI PHASE0 TEST 20261216T135652 Consultation",
+      "status": 200,
+      "success": true,
+      "id": "5c834de8-09b2-4d5e-aeb7-cf7861548633"
+    },
+    {
+      "name": "Review",
+      "label": "AOAI PHASE0 TEST 20261216T135652 Review",
+      "status": 200,
+      "success": true,
+      "id": "0849f5b9-ad93-4e8c-b8b5-9aa82f131627"
+    }
+  ]
+}

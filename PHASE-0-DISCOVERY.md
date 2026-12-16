@@ -67,3 +67,7 @@ The [Master UX & Brand Prototype](docs/phase-0/master-ux-brand.html) contains th
 Protected preview: https://aoai-landing-9jzcsfavg-aoai.vercel.app — deployment `dpl_3GcLbK4kFD43SENet8ubNW2VjAXQ`. Seven authenticated HTTP checks passed, with only the expected Vercel toolbar addition to HTML. Sign-in protection remains enabled, preview submissions are disabled and noindex directives are verified. Production www still points to `dpl_83ivA168RpbUqqRnKYC3z6FTG1ut`. No production promotion, price revision, repository rename, main-repository edit or real submission was performed.
 
 Use the consolidated [founder approval queue](docs/phase-0/approval-queue.md) for all outstanding decisions. Earlier discovery observations remain historical; current implementation and verification state is recorded in the checkpoint report and evidence.
+
+## December 16, 2026 — approved storefront live
+
+The founder accepted the protected preview as the official Phase 0 visual baseline and authorized production release and labeled submission tests. The [production verification report](docs/phase-0/production-release.md) records the live deployment, source commit, rollback point, device screenshots and form evidence. Automatic Git connection, independent Supabase and moderation read-back, email delivery and the latest monitoring heartbeat are tracked there.

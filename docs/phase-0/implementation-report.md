@@ -1,5 +1,7 @@
 # AOAI Phase 0 restoration checkpoint
 
+December 16 update: the founder approved this preview as the official UX baseline. The [production verification report](production-release.md) records the live release, rollback point and subsequent evidence. The December 14 preview checkpoint is preserved below.
+
 December 14, 2026. Source checkpoint: `b018913` in the standalone `aoai-landing` working tree. Changes remain uncommitted so existing history and prior work are preserved. See [discovery](../../PHASE-0-DISCOVERY.md), [visual prototype](master-ux-brand.html) and the single [approval queue](approval-queue.md).
 
 **Protected review preview:** https://aoai-landing-9jzcsfavg-aoai.vercel.app (Vercel sign-in required). Deployment `dpl_3GcLbK4kFD43SENet8ubNW2VjAXQ` is READY, with no production aliases. Forms are intentionally paused.

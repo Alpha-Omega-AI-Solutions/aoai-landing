@@ -2,6 +2,8 @@
 
 Updated December 14, 2026 after explicit founder production approval. [Authorization and rollback record](production-release.md). The earlier queue is preserved in [history](evidence/approval-queue-before-production.md).
 
+December 16 update: production is live. The [production verification report](production-release.md) records remaining access and source connection issues.
+
 ## Approved and executing
 
 - The reviewed preview is the official Phase 0 UX baseline, including original branding, typography, colors and existing catalog/pricing.
