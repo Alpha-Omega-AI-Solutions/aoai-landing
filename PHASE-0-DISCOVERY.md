@@ -75,3 +75,5 @@ The founder accepted the protected preview as the official Phase 0 visual baseli
 At closeout the founder confirmed successful live form use and direct delivery to the designated inbox. This confirmation is recorded separately from the independently observed browser results and API save acknowledgments. Existing production test IDs are used for follow-up database verification.
 
 The closeout check reconfirmed the approved storefront and separate API deployment pointers, the existing daily monitoring schedule, and rendering of a curated review fixture in isolation. The [closeout record](docs/phase-0/production-release.md#infrastructure-closeout) contains current statuses and the dependencies for formal sign-off.
+
+The production API project reference matched MISC. Independent read-back confirmed the scheduled heartbeat, both persisted leads, and the pending test review. The approved standalone repository was reconnected on `master` with automatic domain assignment disabled. Both production domains continued serving the approved storefront deployment.
